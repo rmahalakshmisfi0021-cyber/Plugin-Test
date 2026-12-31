@@ -1,6 +1,9 @@
 {
-  "name": "dotnet-winforms",
-  "version": "0.1.0",
-  "description": "Skills for Windows Forms development: project setup, UI design, data binding, accessibility, and modern .NET practices.",
-  "skills": ["./skills/"]
+  "name": "dotnet-test-migration",
+  "version": "0.1.14",
+  "description": "Skills and an orchestrator agent for migrating .NET test frameworks and platforms: MSTest and xUnit version upgrades, xUnit/NUnit-to-MSTest conversion, VSTest to Microsoft.Testing.Platform, and .runsettings to testconfig.json.",
+  "skills": ["./skills/"],
+  "agents": [
+    "./agents/test-migration.agent.md"
+  ]
 }
