@@ -1,7 +1,6 @@
 {
-  "name": "dotnet",
-  "version": "0.2.8",
-  "description": "C# language server (LSP) integration for coding agents and high-level .NET development skills.",
-  "skills": ["./skills/"],
-  "lspServers": "./.lsp.json"
+  "name": "dotnet-winforms",
+  "version": "0.1.0",
+  "description": "Skills for Windows Forms development: project setup, UI design, data binding, accessibility, and modern .NET practices.",
+  "skills": ["./skills/"]
 }
